@@ -1,0 +1,54 @@
+/* Change these two colours to match your brand */
+:root { --accent: #801cd7; --accent-2: #0891b2; --text: #0f172a; --muted: #64748b; --line: #e2e8f0; --soft: #f5f6ff; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { background: #fff; color: var(--text); font: 16px/1.65 'Segoe UI', system-ui, sans-serif; }
+a { color: inherit; text-decoration: none; }
+nav { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 16px 6vw; background: #ffffffee; border-bottom: 1px solid var(--line); }
+nav div { display: flex; flex-wrap: wrap; gap: 20px; }
+nav a:hover { color: var(--accent); }
+.logo { font-weight: 800; color: var(--accent); }
+main { max-width: 1100px; margin: auto; padding: 0 20px; }
+.hero { text-align: center; padding: 100px 0 80px; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.15; margin: 16px 0; }
+.hero h1 span { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.role { font-size: 1.3rem; font-weight: 600; }
+.hero .muted { margin-bottom: 28px; }
+.muted { color: var(--muted); }
+.pill { display: inline-block; padding: 4px 16px; border-radius: 99px; background: var(--soft); color: var(--accent); font-size: .9rem; }
+section { padding: 56px 0; }
+h2 { font-size: 2rem; margin-bottom: 28px; }
+h2::after { content: ''; display: block; width: 56px; height: 4px; border-radius: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.about { max-width: 750px; font-size: 1.1rem; }
+.timeline { border-left: 2px solid var(--line); padding-left: 24px; display: grid; gap: 32px; }
+.timeline small { color: var(--accent); font-weight: 700; }
+.timeline ul { padding-left: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; }
+.card { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px #4f46e51f; }
+.body { padding: 22px; }
+.card > .body { flex: 1; display: flex; flex-direction: column; gap: 12px; }
+.card > .body.card, div.card.body { display: block; }
+.cover { width: 100%; aspect-ratio: 16/9; border: 0; background: var(--soft); cursor: pointer; }
+.cover img { width: 100%; height: 100%; object-fit: cover; }
+.placeholder { display: grid; place-items: center; cursor: default; color: #fff; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.tags li { background: var(--soft); color: var(--accent); border-radius: 8px; padding: 3px 10px; font-size: .85rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 8px; }
+.btn { display: inline-block; padding: 10px 20px; border-radius: 10px; border: 1px solid var(--accent); background: var(--accent); color: #fff; font: inherit; font-size: .95rem; cursor: pointer; }
+.btn.ghost { background: #fff; color: var(--accent); }
+.btn:disabled { border-color: var(--line); color: var(--muted); cursor: default; }
+.gallery { margin: auto; width: min(1000px, 94vw); border: 0; border-radius: 16px; padding: 16px; }
+.gallery::backdrop { background: #0f172acc; }
+.gallery header, .gallery footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: center; }
+.gallery img { display: block; width: 100%; max-height: 68vh; object-fit: contain; margin: 14px 0; }
+.end { text-align: center; padding: 30px; border-top: 1px solid var(--line); color: var(--muted); }
+#contact p { margin-bottom: 14px; }
+.with-photo { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 48px; text-align: left; }
+.photo { width: 320px; height: 320px; object-fit: cover; object-position: top; border-radius: 50%; border: 6px solid #fff; box-shadow: 0 0 0 4px var(--accent), 0 20px 40px #4f46e533; }
+@media (max-width: 800px) {
+  .with-photo { grid-template-columns: 1fr; justify-items: center; text-align: center; padding-top: 48px; gap: 24px; }
+  .photo { order: -1; width: 220px; height: 220px; }
+}
